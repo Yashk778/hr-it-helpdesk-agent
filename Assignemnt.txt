@@ -1,0 +1,11 @@
+Assignemnt - 
+
+Required:
+
+1. RAG: store the policy documents in a vector database and answer policy questions with sources.
+
+2. MCP: connect the agent to Postgres via an MCP server to answer employee-specific questions (e.g. how many leave days does E102 have left?).
+
+3. Guardrails: block prompt-injection attempts, redact PII in outputs, and refuse questions outside HR/IT.
+
+4. Testing: write 10 test questions (at least 2 prompt-injection attempts and 1 question the agent can't answer) and show the agent's answers in your README.

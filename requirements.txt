@@ -1,0 +1,46 @@
+# 1. Environment and utilities
+python-dotenv
+pydantic
+httpx
+tenacity
+
+# 2. LLM providers
+langchain-google-genai
+langchain-groq
+langchain-openai
+
+# 3. LangChain and LangGraph
+langchain
+langchain-core
+langgraph
+langchain-community
+
+# 4. RAG and document processing
+sentence-transformers
+numpy
+chromadb
+langchain-chroma
+langchain-text-splitters
+pypdf
+rank-bm25
+
+# 5. MCP integration
+mcp
+langchain-mcp-adapters
+
+# 6. PostgreSQL and database
+psycopg[binary]
+sqlalchemy
+
+# 7. Security and guardrails
+presidio-analyzer
+presidio-anonymizer
+
+# 8. Backend API
+fastapi
+uvicorn[standard]
+
+# 9. Testing and code quality
+pytest
+pytest-asyncio
+ruff
