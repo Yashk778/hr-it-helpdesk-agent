@@ -4,6 +4,10 @@ An AI-powered HR/IT Helpdesk Agent built using **LangGraph, RAG, ChromaDB, Postg
 
 The system answers company policy questions using internal documents, retrieves employee-specific information from PostgreSQL through MCP tools, and applies guardrails to detect prompt injection, prevent unauthorized employee data access, and reject out-of-scope queries.
 
+## System Architecture
+
+![HR/IT Helpdesk Agent Architecture](assets/system_architecture.png)
+
 ## Features
 
 - **RAG-based Policy Retrieval:** Answers questions using company HR and IT policy documents.
