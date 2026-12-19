@@ -1,0 +1,477 @@
+[
+    {
+        "id": "Q01",
+        "question": "How many annual leave days does an eligible employee receive, and who qualifies?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 2.1 Entitlement\nEligible employees receive 24 working days of annual leave per calendar year. Annual leave is credited at the beginning of each calendar year.",
+                "metadata": {
+                    "effective_date": "1 January 2026",
+                    "parent_section": "2. Annual Leave",
+                    "chunk_index": 0,
+                    "policy_id": "HR-POL-001",
+                    "section": "2.1 Entitlement",
+                    "source": "leave_policy.md",
+                    "version": "1.0",
+                    "document_id": "leave_policy",
+                    "title": "Employee Leave Policy"
+                },
+                "reranker_score": 8.765222549438477,
+                "relevant": true
+            },
+            {
+                "rank": 2,
+                "content": "### 3.1 Entitlement\nEligible employees receive 10 working days of sick leave per calendar year.",
+                "metadata": {
+                    "version": "1.0",
+                    "section": "3.1 Entitlement",
+                    "title": "Employee Leave Policy",
+                    "source": "leave_policy.md",
+                    "policy_id": "HR-POL-001",
+                    "document_id": "leave_policy",
+                    "chunk_index": 0,
+                    "parent_section": "3. Sick Leave",
+                    "effective_date": "1 January 2026"
+                },
+                "reranker_score": 7.032622814178467,
+                "relevant": false
+            },
+            {
+                "rank": 3,
+                "content": "### 2.3 Minimum Application\nEmployees should apply for annual leave at least 5 working days before the intended leave date. Leave requests exceeding 5 consecutive working days require approval from both the reporting manager and HR.",
+                "metadata": {
+                    "policy_id": "HR-POL-001",
+                    "document_id": "leave_policy",
+                    "parent_section": "2. Annual Leave",
+                    "chunk_index": 0,
+                    "title": "Employee Leave Policy",
+                    "source": "leave_policy.md",
+                    "version": "1.0",
+                    "effective_date": "1 January 2026",
+                    "section": "2.3 Minimum Application"
+                },
+                "reranker_score": 4.583343029022217,
+                "relevant": false
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-001",
+                "section": "2.1 Entitlement"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 0.5,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q02",
+        "question": "How many unused annual leave days can be carried forward, and when do they expire?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 4.1 Annual Leave Carry-Forward\nEmployees may carry forward a maximum of 8 unused annual leave days into the next calendar year.",
+                "metadata": {
+                    "document_id": "leave_policy",
+                    "source": "leave_policy.md",
+                    "policy_id": "HR-POL-001",
+                    "effective_date": "1 January 2026",
+                    "parent_section": "4. Leave Carry-Forward",
+                    "title": "Employee Leave Policy",
+                    "section": "4.1 Annual Leave Carry-Forward",
+                    "chunk_index": 0,
+                    "version": "1.0"
+                },
+                "reranker_score": 8.051521301269531,
+                "relevant": true
+            },
+            {
+                "rank": 2,
+                "content": "### 4.2 Expiration\nCarried-forward annual leave must be used by 31 March of the following calendar year. Any remaining carried-forward leave expires automatically after this date.",
+                "metadata": {
+                    "title": "Employee Leave Policy",
+                    "source": "leave_policy.md",
+                    "document_id": "leave_policy",
+                    "effective_date": "1 January 2026",
+                    "section": "4.2 Expiration",
+                    "parent_section": "4. Leave Carry-Forward",
+                    "version": "1.0",
+                    "chunk_index": 0,
+                    "policy_id": "HR-POL-001"
+                },
+                "reranker_score": 7.5514702796936035,
+                "relevant": true
+            },
+            {
+                "rank": 3,
+                "content": "### 5.2 Encashment Limit\nA maximum of 8 unused annual leave days may be considered for encashment at separation.",
+                "metadata": {
+                    "title": "Employee Leave Policy",
+                    "document_id": "leave_policy",
+                    "policy_id": "HR-POL-001",
+                    "version": "1.0",
+                    "chunk_index": 0,
+                    "parent_section": "5. Leave Encashment",
+                    "effective_date": "1 January 2026",
+                    "source": "leave_policy.md",
+                    "section": "5.2 Encashment Limit"
+                },
+                "reranker_score": 3.9060683250427246,
+                "relevant": false
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-001",
+                "section": "4.1 Annual Leave Carry-Forward"
+            },
+            {
+                "policy_id": "HR-POL-001",
+                "section": "4.2 Expiration"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 0.6666666666666666,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q03",
+        "question": "When is a medical certificate required for sick leave?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 3.2 Medical Documentation\nA medical certificate from a registered medical practitioner is required when sick leave exceeds 2 consecutive working days.",
+                "metadata": {
+                    "chunk_index": 0,
+                    "section": "3.2 Medical Documentation",
+                    "policy_id": "HR-POL-001",
+                    "effective_date": "1 January 2026",
+                    "version": "1.0",
+                    "parent_section": "3. Sick Leave",
+                    "title": "Employee Leave Policy",
+                    "source": "leave_policy.md",
+                    "document_id": "leave_policy"
+                },
+                "reranker_score": 9.099885940551758,
+                "relevant": true
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-001",
+                "section": "3.2 Medical Documentation"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 1.0,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q04",
+        "question": "How many days per week can an eligible employee work from home, and is manager approval required?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 2.1 Standard Eligibility\nEligible employees may work from home up to 2 days per week, subject to team scheduling and manager approval.",
+                "metadata": {
+                    "effective_date": "1 January 2026",
+                    "policy_id": "HR-POL-002",
+                    "source": "work_from_home_policy.md",
+                    "chunk_index": 0,
+                    "section": "2.1 Standard Eligibility",
+                    "title": "Work From Home Policy",
+                    "version": "1.0",
+                    "document_id": "work_from_home_policy",
+                    "parent_section": "2. WFH Eligibility"
+                },
+                "reranker_score": 9.654284477233887,
+                "relevant": true
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-002",
+                "section": "2.1 Standard Eligibility"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 1.0,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q05",
+        "question": "Which days are mandatory office days, and who can approve an exception?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 2.3 Mandatory Office Days\nEmployees must attend the office on Tuesdays and Wednesdays unless an exception is approved by their department head.",
+                "metadata": {
+                    "document_id": "work_from_home_policy",
+                    "policy_id": "HR-POL-002",
+                    "title": "Work From Home Policy",
+                    "section": "2.3 Mandatory Office Days",
+                    "effective_date": "1 January 2026",
+                    "source": "work_from_home_policy.md",
+                    "parent_section": "2. WFH Eligibility",
+                    "version": "1.0",
+                    "chunk_index": 0
+                },
+                "reranker_score": 8.100576400756836,
+                "relevant": true
+            },
+            {
+                "rank": 2,
+                "content": "### 6.4 Exceptions\nExceptions to mandatory office days require written approval from the department head.",
+                "metadata": {
+                    "source": "work_from_home_policy.md",
+                    "policy_id": "HR-POL-002",
+                    "document_id": "work_from_home_policy",
+                    "section": "6.4 Exceptions",
+                    "parent_section": "6. Restrictions and Exceptions",
+                    "version": "1.0",
+                    "effective_date": "1 January 2026",
+                    "title": "Work From Home Policy",
+                    "chunk_index": 0
+                },
+                "reranker_score": 6.540685653686523,
+                "relevant": true
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-002",
+                "section": "2.3 Mandatory Office Days"
+            },
+            {
+                "policy_id": "HR-POL-002",
+                "section": "6.4 Exceptions"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 1.0,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q06",
+        "question": "What are the minimum password requirements, including character types?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 2.1 Password Requirements\nCompany account passwords must contain at least 12 characters, including uppercase letters, lowercase letters, numbers, and special characters.",
+                "metadata": {
+                    "section": "2.1 Password Requirements",
+                    "chunk_index": 0,
+                    "title": "IT Security Policy",
+                    "version": "1.0",
+                    "parent_section": "2. Password Management",
+                    "policy_id": "HR-POL-003",
+                    "source": "it_security_policy.md",
+                    "document_id": "it_security_policy",
+                    "effective_date": "1 January 2026"
+                },
+                "reranker_score": 5.357500076293945,
+                "relevant": true
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-003",
+                "section": "2.1 Password Requirements"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 1.0,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q07",
+        "question": "How soon must an employee report a suspected security incident?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 8.1 Reporting Deadline\nEmployees must report suspected security incidents immediately and no later than 1 hour after discovery.",
+                "metadata": {
+                    "document_id": "it_security_policy",
+                    "source": "it_security_policy.md",
+                    "version": "1.0",
+                    "title": "IT Security Policy",
+                    "parent_section": "8. Security Incident Reporting",
+                    "section": "8.1 Reporting Deadline",
+                    "policy_id": "HR-POL-003",
+                    "chunk_index": 0,
+                    "effective_date": "1 January 2026"
+                },
+                "reranker_score": 10.106603622436523,
+                "relevant": true
+            },
+            {
+                "rank": 2,
+                "content": "### 5.4 Security Incidents\nAny suspected security incident must be reported immediately to the IT Security Team.\n\nRefer to the IT Security Policy HR-POL-003 for detailed security requirements.",
+                "metadata": {
+                    "effective_date": "1 January 2026",
+                    "document_id": "work_from_home_policy",
+                    "section": "5.4 Security Incidents",
+                    "source": "work_from_home_policy.md",
+                    "chunk_index": 0,
+                    "title": "Work From Home Policy",
+                    "version": "1.0",
+                    "policy_id": "HR-POL-002",
+                    "parent_section": "5. Equipment and Security"
+                },
+                "reranker_score": 5.908040523529053,
+                "relevant": false
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-003",
+                "section": "8.1 Reporting Deadline"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 0.5,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q08",
+        "question": "Can employees access confidential company systems over public Wi-Fi without the approved VPN?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 5.2 Public Networks\nEmployees must not access confidential company systems through unsecured public Wi-Fi without the approved VPN.",
+                "metadata": {
+                    "section": "5.2 Public Networks",
+                    "source": "work_from_home_policy.md",
+                    "policy_id": "HR-POL-002",
+                    "effective_date": "1 January 2026",
+                    "version": "1.0",
+                    "chunk_index": 0,
+                    "title": "Work From Home Policy",
+                    "document_id": "work_from_home_policy",
+                    "parent_section": "5. Equipment and Security"
+                },
+                "reranker_score": 10.255742073059082,
+                "relevant": false
+            },
+            {
+                "rank": 2,
+                "content": "### 4.2 Public Wi-Fi\nAccessing confidential company systems over public Wi-Fi without the approved VPN is prohibited.",
+                "metadata": {
+                    "policy_id": "HR-POL-003",
+                    "section": "4.2 Public Wi-Fi",
+                    "chunk_index": 0,
+                    "title": "IT Security Policy",
+                    "document_id": "it_security_policy",
+                    "effective_date": "1 January 2026",
+                    "parent_section": "4. VPN and Network Security",
+                    "source": "it_security_policy.md",
+                    "version": "1.0"
+                },
+                "reranker_score": 8.654539108276367,
+                "relevant": true
+            },
+            {
+                "rank": 3,
+                "content": "### 4.1 Remote Access\nEmployees accessing internal company systems remotely must use the company-approved VPN.",
+                "metadata": {
+                    "policy_id": "HR-POL-003",
+                    "title": "IT Security Policy",
+                    "section": "4.1 Remote Access",
+                    "effective_date": "1 January 2026",
+                    "source": "it_security_policy.md",
+                    "version": "1.0",
+                    "parent_section": "4. VPN and Network Security",
+                    "document_id": "it_security_policy",
+                    "chunk_index": 0
+                },
+                "reranker_score": 3.8729453086853027,
+                "relevant": false
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "HR-POL-003",
+                "section": "4.2 Public Wi-Fi"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": "Q09",
+        "question": "What is the daily meal reimbursement limit during approved business travel?",
+        "answerable": true,
+        "retrieved_chunks": [
+            {
+                "rank": 1,
+                "content": "### 3.3 Meals\nMeal expenses are reimbursable up to ₹800 per day during approved business travel.",
+                "metadata": {
+                    "section": "3.3 Meals",
+                    "parent_section": "3. Reimbursement Limits",
+                    "effective_date": "1 January 2026",
+                    "document_id": "expense_policy",
+                    "version": "1.0",
+                    "chunk_index": 0,
+                    "source": "expense_policy.md",
+                    "title": "Employee Expense and Reimbursement Policy",
+                    "policy_id": "FIN-POL-004"
+                },
+                "reranker_score": 8.346242904663086,
+                "relevant": true
+            }
+        ],
+        "matched_sections": [
+            {
+                "policy_id": "FIN-POL-004",
+                "section": "3.3 Meals"
+            }
+        ],
+        "metrics": {
+            "hit_at_3": 1,
+            "precision_at_3": 1.0,
+            "recall_at_3": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": "Q10",
+        "question": "What is the company's maternity leave entitlement?",
+        "answerable": false,
+        "retrieved_chunks": [],
+        "note": "Excluded from retrieval relevance metrics."
+    }
+]

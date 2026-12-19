@@ -1,0 +1,10 @@
+{
+    "total_questions": 10,
+    "answerable_questions": 9,
+    "refusal_accuracy": 1.0,
+    "unanswerable_questions": 1,
+    "hit_rate_at_3": 0.8888888888888888,
+    "precision_at_3": 0.7222222222222222,
+    "recall_at_3": 0.8333333333333334,
+    "mrr": 0.8333333333333334
+}

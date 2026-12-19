@@ -1,0 +1,25 @@
+Ouput of Chunker v1 :
+
+
+Loading evaluation dataset...
+Loading policy documents...
+Loaded 4 policy documents.
+Creating chunks...
+Created 138 chunks.
+Loading embedding model...
+Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 590.95it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating Chunking V1 vector store...
+None
+Running Chunking V1 retrieval evaluation...
+
+CHUNKING V1 RESULTS
+total_questions: 10
+answerable_questions: 9
+unanswerable_questions: 1
+hit_rate_at_3: 1.0000
+precision_at_3: 0.4074
+recall_at_3: 0.9444
+mrr: 0.9444
+
+Results saved successfully.

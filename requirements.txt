@@ -17,6 +17,7 @@ langchain-community
 
 # 4. RAG and document processing
 sentence-transformers
+langchain-huggingface
 numpy
 chromadb
 langchain-chroma

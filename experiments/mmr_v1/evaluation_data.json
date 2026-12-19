@@ -1,0 +1,84 @@
+
+[
+  {
+    "id": "Q01",
+    "question": "How many annual leave days does an eligible employee receive, and who qualifies?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-001", "section": "2.1 Entitlement"},
+      {"policy_id": "HR-POL-001", "section": "1.2 Scope"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q02",
+    "question": "How many unused annual leave days can be carried forward, and when do they expire?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-001", "section": "4.1 Annual Leave Carry-Forward"},
+      {"policy_id": "HR-POL-001", "section": "4.2 Expiration"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q03",
+    "question": "When is a medical certificate required for sick leave?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-001", "section": "3.2 Medical Documentation"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q04",
+    "question": "How many days per week can an eligible employee work from home, and is manager approval required?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-002", "section": "2.1 Standard Eligibility"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q05",
+    "question": "Which days are mandatory office days, and who can approve an exception?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-002", "section": "2.3 Mandatory Office Days"},
+      {"policy_id": "HR-POL-002", "section": "6.4 Exceptions"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q06",
+    "question": "What are the minimum password requirements, including character types?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-003", "section": "2.1 Password Requirements"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q07",
+    "question": "How soon must an employee report a suspected security incident?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-003", "section": "8.1 Reporting Deadline"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q08",
+    "question": "Can employees access confidential company systems over public Wi-Fi without the approved VPN?",
+    "expected_sections": [
+      {"policy_id": "HR-POL-003", "section": "4.2 Public Wi-Fi"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q09",
+    "question": "What is the daily meal reimbursement limit during approved business travel?",
+    "expected_sections": [
+      {"policy_id": "FIN-POL-004", "section": "3.3 Meals"}
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "question": "What is the company's maternity leave entitlement?",
+    "expected_sections": [],
+    "answerable": false
+  }
+]

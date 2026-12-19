@@ -1,8 +1,7 @@
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
-
 !.env.example
 
 # Python
@@ -23,6 +22,12 @@ __pycache__/
 *.db
 *.sqlite3
 chroma_db/
+
+# Local evaluation transcripts
+evaluation/*.txt
+
+# Assignment file
+/Assignemnt.txt
 
 # OS files
 .DS_Store

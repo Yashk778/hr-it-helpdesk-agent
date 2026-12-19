@@ -1,0 +1,19 @@
+Loading evaluation dataset...
+Loading policy documents...
+Loaded 4 policy documents.
+Creating chunks...
+Created 171 chunks.
+Loading embedding model...
+Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 7412.85it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating baseline vector store...
+Running baseline retrieval evaluation...
+
+========== BASELINE RESULTS ==========
+total_questions: 10
+answerable_questions: 9
+unanswerable_questions: 1
+hit_rate_at_3: 1.0000
+precision_at_3: 0.4074
+recall_at_3: 0.9444
+mrr: 0.9444

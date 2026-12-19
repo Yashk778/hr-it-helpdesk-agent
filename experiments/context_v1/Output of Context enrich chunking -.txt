@@ -1,0 +1,36 @@
+Output of Context enrich chunking ->
+
+Loading evaluation dataset...
+Loading policy documents...
+Loaded 4 policy documents.
+Creating Chunking V1 chunks...
+Created 138 chunks.
+Loading embedding model...
+Loading weights: 100%|█████████████████████████████████████████████████| 103/103 [00:00<00:00, 1180.87it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Creating Context V1 vector store...
+Loading cross-encoder reranker...
+Loading weights: 100%|█████████████████████████████████████████████████| 105/105 [00:00<00:00, 1061.73it/s]
+Running Context V1 evaluation...
+Q01 | Top reranker score: 8.03929615020752
+Q02 | Top reranker score: 7.226292610168457
+Q03 | Top reranker score: 7.431692123413086
+Q04 | Top reranker score: 8.568645477294922
+Q05 | Top reranker score: 6.437427997589111
+Q06 | Top reranker score: 2.9562182426452637
+Q07 | Top reranker score: 9.478885650634766
+Q08 | Top reranker score: 9.463768005371094
+Q09 | Top reranker score: 8.10744571685791
+Q10 | Top reranker score: -2.4883079528808594
+
+CONTEXT V1 RESULTS
+total_questions: 10
+answerable_questions: 9
+refusal_accuracy: 1.0000
+unanswerable_questions: 1
+hit_rate_at_3: 0.8889
+precision_at_3: 0.7222
+recall_at_3: 0.8333
+mrr: 0.8333
+
+Context V1 results saved successfully.
